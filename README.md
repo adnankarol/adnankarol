@@ -1,68 +1,52 @@
-<h1 align="center">Hi 👋, I'm Adnan</h1>
-<h3 align="center">Full-Stack Data Scientist | Machine Learning | Deep Learning | Data Science Enthusiast</h3>
+<div align="center">
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=adnankarol&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
-</p>
+<!-- Optional: Replace with a custom SVG/PNG banner in your profile repo (e.g., ./assets/banner.svg) -->
+# Hi, I'm Adnan Karol 👋
 
-<p align="center">
-  <a href="https://de.linkedin.com/in/adnan-karol-aa1666179" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0e76a8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://adnankarol.medium.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
-  </a>
-  <a href="http://adnan-karol.mystrikingly.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Website-3b5998?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website" />
-  </a>
-</p>
+**Full-Stack Data Scientist** · Machine Learning · Deep Learning · Cloud & IoT Intelligence  
+*M.Sc. Information Technology, University of Stuttgart · Based in Germany*
+
+[![Profile Views](https://komarev.com/ghpvc/?username=adnankarol&label=Profile%20views&color=0e75b6&style=flat-square)](https://github.com/adnankarol)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adnan-karol-aa1666179/)
+[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://adnankarol.medium.com/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://karoladnan.lovable.app)
+
+</div>
+
+---
 
 ## 👨‍💻 About Me
 
-🎓 I'm a professional Full-Stack Data Scientist based in Germany, with a Master's degree in Information Technology from the University of Stuttgart.
+I build end-to-end data products—from statistical exploration and model training to cloud-deployed APIs and services.
 
-💡 I thrive on solving real-world problems using machine learning, deep learning, and statistical analysis. I’m particularly passionate about:
+- 🎓 **Education:** M.Sc. in Information Technology, University of Stuttgart
+- 🔍 **Exploratory Data Analysis:** Uncovering anomalies, seasonality, and signal in noisy telemetry
+- 💧 **Applied ML & IoT:** Intelligent algorithms for smart devices detecting water leaks and overflows
+- ✍️ **Technical Writing:** Practical breakdowns on [Medium](https://adnankarol.medium.com/)
 
-- 🔍 Performing in-depth Exploratory Data Analysis (EDA)
-- 🧠 Developing intelligent algorithms for smart devices that detect water leaks and overflows
-- ✍️ Writing technical blogs to share knowledge and experiences — [check them out here](https://adnankarol.medium.com)
-
-🌱 Always open to learning, collaboration, and exciting opportunities in data science and beyond.
-
-📬 Let’s connect on [LinkedIn](https://www.linkedin.com/in/adnan-karol-aa1666179/) or visit my [portfolio site](https://karoladnan.lovable.app) for more.
-
+---
 
 ## 🛠️ Tech Stack
 
-<p align="center">
-  <!-- Add or remove icons as needed -->
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" />
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="Scikit-Learn" width="40" />
-  <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="Seaborn" width="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="Pandas" width="40" />
-  <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="OpenCV" width="40" />
-  <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="TensorFlow" width="40" />
-  <img src="https://www.vectorlogo.zone/logos/docker/docker-icon.svg" alt="Docker" width="40" />
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" />
-  <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="40" />
-  <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="MongoDB" width="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="Node.js" width="40" />
-</p>
+| Category | Tools & Technologies |
+| :--- | :--- |
+| **Cloud Platforms** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=FF9900) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white) ![Microsoft Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) |
+| **ML & Data Science** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logo=python&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) |
+| **DevOps & Systems** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) |
+| **Databases** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) |
+| **Web & Full-Stack** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
 
+---
 
-## 📊 GitHub Stats
+## 📈 GitHub Activity
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=adnankarol&show_icons=true&locale=en&layout=compact" alt="Top Languages" />
-</p>
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=adnankarol&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adnankarol&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
+</div>
 
+---
 
-## 🤝 Let’s Collaborate
+## 🤝 Let's Connect
 
-I'm always happy to connect with fellow data enthusiasts, developers, or anyone interested in tech. Don’t hesitate to reach out for collaborations, projects, or just a chat!
-
+Open to collaborations, applied ML/IoT engineering roles, and technical discussions. Reach out via [LinkedIn](https://www.linkedin.com/in/adnan-karol-aa1666179/) or explore my work on my [portfolio](https://karoladnan.lovable.app).
