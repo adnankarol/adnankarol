@@ -1,9 +1,9 @@
 <div align="center">
 
 <!-- Optional: Replace with a custom SVG/PNG banner in your profile repo (e.g., ./assets/banner.svg) -->
-# Hi, I'm Adnan Karol 👋
+# Hi, I'm Adnan
 
-**Full-Stack Data Scientist** · Machine Learning · Deep Learning · Cloud & IoT Intelligence  
+**Data Scientist** · Machine Learning · Deep Learning · Cloud Technologies  
 *M.Sc. Information Technology, University of Stuttgart · Based in Germany*
 
 [![Profile Views](https://komarev.com/ghpvc/?username=adnankarol&label=Profile%20views&color=0e75b6&style=flat-square)](https://github.com/adnankarol)
